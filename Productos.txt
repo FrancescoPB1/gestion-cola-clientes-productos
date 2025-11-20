@@ -1,0 +1,6 @@
+Monitor LG 55",Aparatos PC,875,8
+God of war (PS4),Videojuegos,100,21
+Mortal kombat X (PS4),Videojuegos,150,5
+Spiderman (PS4),Videojuegos,170,10
+XBOX360,Consolas,670,24
+PS4,Consolas,890,10
